@@ -1,0 +1,14 @@
+<div>
+  <h1>Payment Playground</h1>
+  <button (click)="initiatePayment()">Make Payment</button>
+  
+  <div *ngIf="paymentResponse">
+    <h2>Payment Response:</h2>
+    <pre>{{ paymentResponse | json }}</pre>
+  </div>
+  
+  <div *ngIf="errorMessage" class="error">
+    <h2>Error:</h2>
+    <p>{{ errorMessage }}</p>
+  </div>
+</div>
